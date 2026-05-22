@@ -6,5 +6,6 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("One more testing");
         System.out.println("Here we go");
+        System.out.println("This is super-feature!");
     }
 }
